@@ -6481,11 +6481,6 @@ dependencies = [
 ]
 
 [[patch.unused]]
-name = "block"
-version = "0.1.6"
-source = "git+https://github.com/Dicklesworthstone/rust-block?rev=b39ae859d1ee8e8cb5eef6a516471f1578d26b96#b39ae859d1ee8e8cb5eef6a516471f1578d26b96"
-
-[[patch.unused]]
 name = "waterkit-audio"
 version = "0.2.0"
 source = "git+https://github.com/water-rs/waterkit?branch=main#b4f93fd62acfece53061e7c3125b5b954e66d86c"
