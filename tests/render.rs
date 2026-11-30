@@ -10,12 +10,13 @@
 
 use std::path::PathBuf;
 
+use waterui_core::layout::Rect;
 #[cfg(feature = "text")]
 use waterui_core::layout::Size;
-use waterui_core::layout::{Affine2, Rect};
 use waterui_graphics::canvas::Drawing;
 use waterui_graphics::color::WorkingColor;
 use waterui_graphics::{OffscreenRenderer, OffscreenSize};
+use waterui_layout::Affine2;
 use waterui_svg::Svg;
 #[cfg(feature = "text")]
 use waterui_svg::usvg::fontdb;
