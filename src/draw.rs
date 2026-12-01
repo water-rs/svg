@@ -35,13 +35,14 @@ use alloc::rc::Rc;
 use alloc::vec::Vec;
 use core::cell::Cell;
 
-use waterui_core::layout::{Affine2, Point};
+use waterui_core::layout::Point;
 use waterui_core::reactive::{Computed, SignalExt as _};
 use waterui_graphics::canvas::{
     BlendMode, Cap, ColorStop, Cx, DrawingCx, Extend, FillRule, Interpolation, Join, Layer,
     LinearGradient, Paint, Path, RadialGradient, StrokeStyle,
 };
 use waterui_graphics::color::{WorkingColor, srgb_to_linear, working};
+use waterui_layout::Affine2;
 
 use crate::document::Document;
 use crate::usvg;

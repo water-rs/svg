@@ -2,7 +2,8 @@
 
 use alloc::string::String;
 
-use waterui_core::layout::{Affine2, Size};
+use waterui_core::layout::Size;
+use waterui_layout::Affine2;
 
 /// A parsed SVG document.
 ///
