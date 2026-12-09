@@ -698,7 +698,7 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 [[package]]
 name = "cherenkov"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "arc-swap",
  "async-channel",
@@ -724,7 +724,7 @@ dependencies = [
 [[package]]
 name = "cherenkov-cpu"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "arrayvec",
  "cherenkov",
@@ -748,7 +748,7 @@ dependencies = [
 [[package]]
 name = "cherenkov-gpu"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "ash",
  "block2 0.6.2",
@@ -804,7 +804,7 @@ dependencies = [
 [[package]]
 name = "cherenkov-record"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "cherenkov-shader",
  "color",
@@ -824,7 +824,7 @@ dependencies = [
 [[package]]
 name = "cherenkov-shader"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "half",
  "naga",
@@ -834,7 +834,7 @@ dependencies = [
 [[package]]
 name = "cherenkov-simd"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "fearless_simd",
 ]
@@ -842,7 +842,7 @@ dependencies = [
 [[package]]
 name = "cherenkov-stroke"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "kurbo",
  "num-bigint",
@@ -852,7 +852,7 @@ dependencies = [
 [[package]]
 name = "cocoa-ui"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "bitflags",
  "block2 0.6.2",
@@ -1379,7 +1379,7 @@ dependencies = [
 [[package]]
 name = "filtrate"
 version = "0.2.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "blocking",
  "bytemuck",
@@ -1402,7 +1402,7 @@ dependencies = [
 [[package]]
 name = "filtrate-core"
 version = "0.2.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "askama",
 ]
@@ -1410,7 +1410,7 @@ dependencies = [
 [[package]]
 name = "filtrate-derive"
 version = "0.1.0"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -1808,7 +1808,7 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 [[package]]
 name = "hydrolysis"
 version = "0.3.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "accesskit",
  "accesskit_ios",
@@ -1927,7 +1927,7 @@ dependencies = [
 [[package]]
 name = "hydrolysis-style"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "cherenkov-record",
  "kurbo",
@@ -5449,7 +5449,7 @@ dependencies = [
 [[package]]
 name = "waterui"
 version = "0.5.2"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "waterui-internal",
 ]
@@ -5457,7 +5457,7 @@ dependencies = [
 [[package]]
 name = "waterui-accessibility"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "suiteki",
@@ -5468,7 +5468,7 @@ dependencies = [
 [[package]]
 name = "waterui-animation"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "smallvec",
@@ -5481,7 +5481,7 @@ dependencies = [
 [[package]]
 name = "waterui-apple-menu"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "cocoa-ui",
  "nami",
@@ -5493,7 +5493,7 @@ dependencies = [
 [[package]]
 name = "waterui-assets"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "blocking",
  "memmap2",
@@ -5506,7 +5506,7 @@ dependencies = [
 [[package]]
 name = "waterui-assets-core"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "blocking",
  "tempfile",
@@ -5516,7 +5516,7 @@ dependencies = [
 [[package]]
 name = "waterui-assets-macros"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -5529,7 +5529,7 @@ dependencies = [
 [[package]]
 name = "waterui-assets-planner"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "cargo_metadata",
  "heck",
@@ -5545,7 +5545,7 @@ dependencies = [
 [[package]]
 name = "waterui-backend-core"
 version = "0.5.2"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "accesskit",
  "cpu-time",
@@ -5584,7 +5584,7 @@ dependencies = [
 [[package]]
 name = "waterui-capture"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "thiserror 2.0.21",
@@ -5594,7 +5594,7 @@ dependencies = [
 [[package]]
 name = "waterui-color"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "cherenkov-record",
  "color",
@@ -5609,7 +5609,7 @@ dependencies = [
 [[package]]
 name = "waterui-contract"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "tracing",
 ]
@@ -5617,7 +5617,7 @@ dependencies = [
 [[package]]
 name = "waterui-controls"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "executor-core",
  "nami",
@@ -5644,7 +5644,7 @@ dependencies = [
 [[package]]
 name = "waterui-core"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "anyhow",
  "nami",
@@ -5660,12 +5660,12 @@ dependencies = [
 [[package]]
 name = "waterui-easing"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 
 [[package]]
 name = "waterui-form"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "getrandom",
  "jiff 1.1.1",
@@ -5689,7 +5689,7 @@ dependencies = [
 [[package]]
 name = "waterui-frame-rate"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
 ]
@@ -5697,7 +5697,7 @@ dependencies = [
 [[package]]
 name = "waterui-graphics"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "arc-swap",
  "bytemuck",
@@ -5734,7 +5734,7 @@ dependencies = [
 [[package]]
 name = "waterui-icon"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "waterui-accessibility",
  "waterui-core",
@@ -5747,7 +5747,7 @@ dependencies = [
 [[package]]
 name = "waterui-interaction"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "bitflags",
  "keyboard-types",
@@ -5763,7 +5763,7 @@ dependencies = [
 [[package]]
 name = "waterui-internal"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "suiteki",
@@ -5796,7 +5796,7 @@ dependencies = [
 [[package]]
 name = "waterui-layout"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "num-traits",
@@ -5810,7 +5810,7 @@ dependencies = [
 [[package]]
 name = "waterui-locale"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "fixed_decimal",
  "iana-time-zone",
@@ -5836,7 +5836,7 @@ dependencies = [
 [[package]]
 name = "waterui-locale-parser"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "toml",
 ]
@@ -5844,7 +5844,7 @@ dependencies = [
 [[package]]
 name = "waterui-macros"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "cherenkov-record",
  "heck",
@@ -5860,12 +5860,12 @@ dependencies = [
 [[package]]
 name = "waterui-meta"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 
 [[package]]
 name = "waterui-navigation"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "waterui-controls",
@@ -5882,7 +5882,7 @@ dependencies = [
 [[package]]
 name = "waterui-preview-host"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "thiserror 2.0.21",
  "tracing",
@@ -5894,7 +5894,7 @@ dependencies = [
 [[package]]
 name = "waterui-preview-protocol"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "half",
  "png",
@@ -5907,7 +5907,7 @@ dependencies = [
 [[package]]
 name = "waterui-resources"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "waterui-core",
 ]
@@ -5915,7 +5915,7 @@ dependencies = [
 [[package]]
 name = "waterui-shape"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "waterui-animation",
@@ -5928,7 +5928,7 @@ dependencies = [
 [[package]]
 name = "waterui-signal"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "num-traits",
@@ -5937,7 +5937,7 @@ dependencies = [
 [[package]]
 name = "waterui-structural-transition"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "waterui-animation",
  "waterui-core",
@@ -5963,7 +5963,7 @@ dependencies = [
 [[package]]
 name = "waterui-testing"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "accesskit",
  "cargo_metadata",
@@ -5991,7 +5991,7 @@ dependencies = [
 [[package]]
 name = "waterui-text"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "nami",
  "smallvec",
@@ -6010,7 +6010,7 @@ dependencies = [
 [[package]]
 name = "waterui-url"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 dependencies = [
  "base64",
  "nami-core",
@@ -6021,7 +6021,7 @@ dependencies = [
 [[package]]
 name = "waterui-watcher-set"
 version = "0.5.1"
-source = "git+https://github.com/water-rs/waterui?branch=main#40fb0b8fd14a2fa0e24b2e66cc855eb87e6cb5e2"
+source = "git+https://github.com/water-rs/waterui?branch=main#68bac487e5c4064fbe19e127e79c22dc4501cc17"
 
 [[package]]
 name = "wayland-backend"
