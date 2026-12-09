@@ -1,7 +1,6 @@
 //! The tint of a mounted `Svg` follows a signal: moving it repaints the drawing
-//! in place. The images are written for review by eye.
+//! in place.
 
-use std::path::PathBuf;
 use std::time::Duration;
 
 use hydrolysis_m3::Material3;
@@ -12,13 +11,6 @@ use waterui_svg::Svg;
 use waterui_testing::ui;
 
 const TINTED_ICON: &str = include_str!("data/tinted_icon.svg");
-
-fn output(name: &str) -> PathBuf {
-    let directory =
-        PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("target/svg-artifacts/live_tint");
-    std::fs::create_dir_all(&directory).expect("the output directory is writable");
-    directory.join(name)
-}
 
 #[test]
 fn a_tint_that_changes_repaints_the_mounted_drawing() {
@@ -34,15 +26,29 @@ fn a_tint_that_changes_repaints_the_mounted_drawing() {
                     .foreground(tint.clone())
             }
         });
-    app.capture_snapshot("live_tint", "reactive_tint", "00_orange")
-        .snapshot()
-        .save_png(output("orange.png"))
-        .expect("the snapshot is writable");
+    let orange = app.snapshot();
 
     tint.set(Color::srgb(0, 112, 128));
     app.pump_for(Duration::from_millis(16));
-    app.capture_snapshot("live_tint", "reactive_tint", "01_teal")
-        .snapshot()
-        .save_png(output("teal.png"))
-        .expect("the snapshot is writable");
+    let teal = app.snapshot();
+
+    assert_ne!(
+        orange.rgba8(),
+        teal.rgba8(),
+        "updating the foreground signal must repaint the mounted SVG"
+    );
+    let has_orange_to_teal_shift = orange
+        .rgba8()
+        .as_chunks::<4>()
+        .0
+        .iter()
+        .zip(teal.rgba8().as_chunks::<4>().0.iter())
+        .any(|(before, after)| {
+            u16::from(before[0]) > u16::from(before[2]) + 64
+                && u16::from(after[2]) > u16::from(after[0]) + 64
+        });
+    assert!(
+        has_orange_to_teal_shift,
+        "expected tinted SVG pixels to shift from orange to teal"
+    );
 }

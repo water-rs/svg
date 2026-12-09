@@ -167,10 +167,10 @@ jobs:
     needs: bump
     uses: water-rs/.github/.github/workflows/visual-gallery.yml@main
     with:
+      backend: hydrolysis
+      platform: linux
+      path: examples/svg
       artifact-name: waterui-svg-gallery
-      packages: -p waterui-svg
-      gpu-features: --all-features
-      nextest-args: --test render --test live_tint
 
   result:
     # The single check the `main` ruleset requires: it passes when every

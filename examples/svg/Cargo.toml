@@ -1,0 +1,13 @@
+[package]
+name = "svg-example"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+default = ["text"]
+text = ["waterui-svg/text"]
+
+[dependencies]
+waterui = "0.5.2"
+waterui-svg = { path = "../.." }

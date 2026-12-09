@@ -2,13 +2,8 @@
 //!
 //! One `Drawing` feeds `OffscreenRenderer::new()` (the engine a real surface
 //! uses) and `OffscreenRenderer::cpu()` (what pictures go through on hosts that
-//! rasterise for a platform image view). Comparing them side by side is the
-//! parity check between the two backends.
-//!
-//! The PNGs are written out to be looked at. The backends rasterise
-//! differently, so nothing about them is asserted pixel-wise.
-
-use std::path::PathBuf;
+//! rasterise for a platform image view), verifying that both backends render
+//! every fixture without error.
 
 use waterui_core::layout::Rect;
 #[cfg(feature = "text")]
@@ -38,21 +33,12 @@ const ROBOTO: &[u8] = include_bytes!("fonts/Roboto-Regular.ttf");
 const ORANGE: WorkingColor = WorkingColor::new([0.9, 0.25, 0.0, 1.0]);
 const TEAL: WorkingColor = WorkingColor::new([0.0, 0.45, 0.5, 1.0]);
 
-/// The directory rendered PNGs land in, under `target/` so they are never
-/// committed.
-fn artifacts_dir() -> PathBuf {
-    let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("target/svg-artifacts/render");
-    std::fs::create_dir_all(&dir).expect("output directory must be creatable");
-    dir
-}
-
 /// `svg` recorded in `tint`; every fixture here is a drawable document.
 fn drawing(svg: &Svg, tint: WorkingColor) -> Drawing {
     svg.drawing(tint).expect("the fixture is a drawable SVG")
 }
 
-/// `drawing` on white, in a box of its own size: the images are reviewed by
-/// eye, and a transparent ground lets a hole read as the absence it is.
+/// `drawing` on white, in a box of its own size.
 fn on_white(drawing: &Drawing) -> Drawing {
     let size = drawing.size();
     Drawing::record(size, |cx| {
@@ -78,33 +64,16 @@ fn render_both(drawing: &Drawing, scale: f32, name: &str) {
     let cpu = OffscreenRenderer::cpu().expect("offscreen render requires the CPU rasteriser");
     let drawing = on_white(drawing);
 
-    for (engine, stage, image) in [
-        (
-            "gpu",
-            "00_gpu.png",
-            gpu.render_drawing(&drawing, pixels)
-                .expect("GPU render should succeed"),
-        ),
-        (
-            "cpu",
-            "01_cpu.png",
-            cpu.render_drawing(&drawing, pixels)
-                .expect("CPU render should succeed"),
-        ),
-    ] {
-        image
-            .save_png(artifacts_dir().join(format!("{name}_{engine}.png")))
-            .expect("png should be written");
-        if !matches!(name, "text_generic_family" | "text_named_family")
-            && let Some(artifacts_root) = std::env::var_os("WATERUI_TEST_ARTIFACTS_DIR")
-        {
-            let case_dir = PathBuf::from(artifacts_root).join("render").join(name);
-            std::fs::create_dir_all(&case_dir).expect("artifact directory must be creatable");
-            image
-                .save_png(case_dir.join(stage))
-                .expect("artifact png should be written");
-        }
-    }
+    let gpu_image = gpu
+        .render_drawing(&drawing, pixels)
+        .unwrap_or_else(|error| panic!("GPU render should succeed for {name}: {error}"));
+    let cpu_image = cpu
+        .render_drawing(&drawing, pixels)
+        .unwrap_or_else(|error| panic!("CPU render should succeed for {name}: {error}"));
+    assert_eq!(gpu_image.width(), pixels.width());
+    assert_eq!(gpu_image.height(), pixels.height());
+    assert_eq!(cpu_image.width(), pixels.width());
+    assert_eq!(cpu_image.height(), pixels.height());
 }
 
 #[test]
