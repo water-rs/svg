@@ -57,7 +57,6 @@ waterui-macros = "0.5.1"
 # build. The rendering tests opt back into the engines below.
 waterui-graphics = { version = "0.5.1", default-features = false }
 waterui-layout = "0.5.1"
-suiteki = { version = "0.1", features = ["nami"] }
 tracing = "0.1.44"
 # usvg's default features are `text`, `system-fonts` and `memmap-fonts`. The
 # last two only widen `fontdb` (filesystem and fontconfig scanning,

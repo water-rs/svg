@@ -41,10 +41,9 @@ pub use usvg;
 
 use alloc::string::String;
 
-use suiteki::Str;
 use waterui_core::layout::Size;
 use waterui_core::reactive::SignalExt as _;
-use waterui_core::{AnyView, Computed, Environment, View, contract_violation};
+use waterui_core::{AnyView, Computed, Environment, Str, View, contract_violation};
 use waterui_graphics::canvas::{Canvas, Drawing};
 use waterui_graphics::color::{WorkingColor, installed_color_signal, token};
 use waterui_layout::frame::Frame;
@@ -288,7 +287,7 @@ mod tests {
             Svg::new(TITLED_ICON)
                 .accessible_name()
                 .as_ref()
-                .map(suiteki::Str::as_str),
+                .map(waterui_core::Str::as_str),
             Some("Warning sign")
         );
     }
