@@ -50,13 +50,13 @@ text = ["usvg/text"]
 # builds against declares; they are also the floor this crate needs:
 # `waterui_graphics::canvas` exists only on these versions.
 [dependencies]
-waterui-core = "0.5.1"
-waterui-macros = "0.5.1"
+waterui-core = ">=0.5.1, <0.7"
+waterui-macros = ">=0.5.1, <0.7"
 # `default-features = false` drops `gpu`: the crate only records onto
 # `waterui_graphics::canvas`, so the engine crates stay out of a default
 # build. The rendering tests opt back into the engines below.
-waterui-graphics = { version = "0.5.1", default-features = false }
-waterui-layout = "0.5.1"
+waterui-graphics = { version = ">=0.5.1, <0.7", default-features = false }
+waterui-layout = ">=0.5.1, <0.7"
 tracing = "0.1.44"
 # usvg's default features are `text`, `system-fonts` and `memmap-fonts`. The
 # last two only widen `fontdb` (filesystem and fontconfig scanning,
@@ -69,10 +69,10 @@ usvg = { version = "0.48.1", default-features = false }
 # The rendering tests draw a `Drawing` through the Cherenkov GPU engine and the
 # CPU rasteriser, so the tests need the engine-backed half of the graphics
 # crate even though the crate itself records without one.
-waterui-graphics = { version = "0.5.1", features = ["gpu", "cpu", "image-decode"] }
+waterui-graphics = { version = ">=0.5.1, <0.7", features = ["gpu", "cpu", "image-decode"] }
 
-waterui = "0.5.2"
-waterui-testing = "0.5.1"
+waterui = ">=0.5.2, <0.7"
+waterui-testing = ">=0.5.1, <0.7"
 # The style the rendered (geometry-answering) test session is mounted with.
 hydrolysis-m3 = "0.3.1"
 pollster = "1.0"
